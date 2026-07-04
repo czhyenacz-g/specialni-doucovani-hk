@@ -1,0 +1,335 @@
+---
+const siteUrl = 'https://www.specialni-doucovani-hk.cz';
+const title = 'Speciální doučování Hradec Králové | Mgr. Alena Förstlová';
+const description =
+  'Pedagogická a speciálně pedagogická péče v Hradci Králové a okolí. Doučování žáků 1. stupně ZŠ, náprava specifických poruch učení a konzultace. Mgr. Alena Förstlová, tel. 775 975 896.';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'EducationalOrganization',
+  name: 'Speciální doučování Hradec Králové – Mgr. Alena Förstlová',
+  founder: {
+    '@type': 'Person',
+    name: 'Mgr. Alena Förstlová',
+  },
+  description,
+  url: siteUrl,
+  telephone: '+420775975896',
+  email: 'fikaa@seznam.cz',
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Hradec Králové',
+    addressCountry: 'CZ',
+  },
+  areaServed: 'Hradec Králové a okolí',
+};
+---
+
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📚</text></svg>" />
+
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={siteUrl + '/'} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={siteUrl + '/'} />
+    <meta property="og:locale" content="cs_CZ" />
+    <meta property="og:image" content={siteUrl + '/images/hero.jpg'} />
+
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  </head>
+  <body>
+    <header class="hero">
+      <picture class="hero__media">
+        <source srcset="/images/hero.webp" type="image/webp" />
+        <img
+          src="/images/hero.jpg"
+          alt="Učebna pro doučování v Hradci Králové"
+          width="1920"
+          height="1377"
+          fetchpriority="high"
+        />
+      </picture>
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <h1>Pedagogická a speciálně pedagogická péče</h1>
+        <p class="hero__subtitle">Hradec Králové a okolí</p>
+        <p class="hero__name">Mgr. ALENA FÖRSTLOVÁ</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="offer" aria-labelledby="offer-heading">
+        <h2 id="offer-heading">Nabídka</h2>
+
+        <div class="offer__grid">
+          <article class="offer__card">
+            <h3>Doučování a rozvoj žáků 1. stupně žáků ZŠ</h3>
+            <ul>
+              <li>Důraz kladen na jedinečnost a individualitu žáků</li>
+              <li>Rozbor aktuálních potřeb žáků – pomoc s dosažením stanovených cílů</li>
+              <li>Pomoc k získání sebevědomí a radosti ze školní práce</li>
+              <li>Klidné prostředí, které vede k co nejlepším výsledkům v rámci osobních možností</li>
+              <li>Rozvoj čtenářské gramotnosti</li>
+            </ul>
+          </article>
+
+          <article class="offer__card">
+            <h3>Speciálně pedagogická péče</h3>
+            <ul>
+              <li>Speciální a individuální přístup; uplatňování speciálně pedagogických postupů</li>
+              <li>Pomoc a podpora dětí s vývojovými poruchami učení, motivace</li>
+              <li>Rozvoj oslabených funkcí</li>
+              <li>Pomoc v plánování postupů, v orientaci v činnosti, pomoc se strukturalizací učiva</li>
+              <li>
+                Rozvoj grafomotoriky, zrakového vnímání, sluchového rozlišování, sluchové
+                analýzy/syntézy, sluchové paměti, prostorové orientace, slovní zásoby a tvoření
+                vět, jazykového citu
+              </li>
+            </ul>
+          </article>
+
+          <article class="offer__card">
+            <h3>Konzultační činnost</h3>
+            <ul>
+              <li>Konzultace se žáky, s rodiči, s dospělými</li>
+              <li>Rozbor situací, hledání pomoci</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="info" aria-labelledby="info-heading">
+        <h2 id="info-heading" class="visually-hidden">Informace o výuce</h2>
+        <p>Lekce jsou buď formou online výuky, nebo osobně – učebna v centru Hradce Králové.</p>
+        <p>Možnosti výuky o prázdninách a o víkendech po individuální domluvě.</p>
+      </section>
+
+      <section class="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Kontakt</h2>
+        <p class="contact__item">
+          <a href="tel:+420775975896">tel.: +420 775 975 896</a>
+        </p>
+        <p class="contact__item">
+          <a href="mailto:fikaa@seznam.cz">e-mail: fikaa@seznam.cz</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; {new Date().getFullYear()} Mgr. Alena Förstlová</p>
+    </footer>
+  </body>
+</html>
+
+<style>
+  :root {
+    --color-text: #22303f;
+    --color-muted: #526277;
+    --color-bg: #ffffff;
+    --color-surface: #f4f7fa;
+    --color-accent: #2f6f8f;
+    --color-border: #dde4ea;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    color: var(--color-text);
+    background: var(--color-bg);
+    line-height: 1.6;
+  }
+
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  /* Hero */
+  .hero {
+    position: relative;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    color: #fff;
+  }
+
+  .hero__media {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+  }
+
+  .hero__media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+    display: block;
+  }
+
+  .hero__overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+      180deg,
+      rgba(20, 35, 48, 0.55) 0%,
+      rgba(20, 35, 48, 0.65) 60%,
+      rgba(20, 35, 48, 0.8) 100%
+    );
+  }
+
+  .hero__content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 4rem 1.5rem;
+    max-width: 46rem;
+  }
+
+  .hero__content h1 {
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    margin: 0 0 0.75rem;
+    font-weight: 600;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+  }
+
+  .hero__subtitle {
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    margin: 0 0 2rem;
+    opacity: 0.95;
+  }
+
+  .hero__name {
+    font-size: clamp(1.1rem, 3vw, 1.5rem);
+    letter-spacing: 0.08em;
+    font-weight: 700;
+    margin: 0;
+    text-transform: uppercase;
+  }
+
+  /* Main sections */
+  main {
+    max-width: 64rem;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+
+  section {
+    padding: 3rem 0;
+  }
+
+  .offer h2,
+  .contact h2 {
+    text-align: center;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    color: var(--color-accent);
+    margin: 0 0 2rem;
+  }
+
+  .offer__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    gap: 1.5rem;
+  }
+
+  .offer__card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 0.5rem;
+    padding: 1.75rem;
+  }
+
+  .offer__card h3 {
+    margin: 0 0 1rem;
+    font-size: 1.15rem;
+    color: var(--color-text);
+  }
+
+  .offer__card ul {
+    margin: 0;
+    padding-left: 1.2rem;
+    color: var(--color-muted);
+  }
+
+  .offer__card li {
+    margin-bottom: 0.6rem;
+  }
+
+  .offer__card li:last-child {
+    margin-bottom: 0;
+  }
+
+  .info {
+    text-align: center;
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+    color: var(--color-muted);
+  }
+
+  .info p {
+    margin: 0.5rem 0;
+  }
+
+  .contact {
+    text-align: center;
+  }
+
+  .contact__item {
+    margin: 0.5rem 0;
+    font-size: 1.15rem;
+  }
+
+  .contact__item a {
+    color: var(--color-accent);
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  .contact__item a:hover,
+  .contact__item a:focus-visible {
+    text-decoration: underline;
+  }
+
+  footer {
+    text-align: center;
+    padding: 2rem 1.5rem 3rem;
+    color: var(--color-muted);
+    font-size: 0.9rem;
+  }
+
+  @media (max-width: 600px) {
+    .hero {
+      min-height: 50vh;
+    }
+
+    section {
+      padding: 2rem 0;
+    }
+  }
+</style>
