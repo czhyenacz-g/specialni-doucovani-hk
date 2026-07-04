@@ -125,6 +125,9 @@ const jsonLd = {
 
     <footer>
       <p>&copy; {new Date().getFullYear()} Mgr. Alena Förstlová</p>
+      <p class="credit">
+        webdesign: <a href="mailto:hynek@darbujan.com">hynek@darbujan.com</a>
+      </p>
     </footer>
   </body>
 </html>
@@ -321,6 +324,16 @@ const jsonLd = {
     padding: 2rem 1.5rem 3rem;
     color: var(--color-muted);
     font-size: 0.9rem;
+  }
+
+  footer .credit {
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    opacity: 0.75;
+  }
+
+  footer .credit a {
+    color: inherit;
   }
 
   @media (max-width: 600px) {
